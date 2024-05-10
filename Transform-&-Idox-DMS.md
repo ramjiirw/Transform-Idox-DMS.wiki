@@ -1,7 +1,3 @@
-**Transform for Idox DMS Course Profile**
-
-
-
 **Transform for Idox DMS Training Files [Including User Guide]**
 
 _The course file can only run on 32 Bit MS Access_
