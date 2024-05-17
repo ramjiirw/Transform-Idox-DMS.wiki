@@ -1,4 +1,4 @@
-**Transform for Idox DMS Training Files [Including User Guide]**
+### **Transform for Idox DMS Training Files [Including User Guide]**
 
 **_The Transform tool can only be run on 32 Bit MS Access_**
 
@@ -13,6 +13,6 @@ The opened transform tool will appear as below:
 
 4. Place the .csv files so that they are available to import into the transform tool during the training
 
-**Files to Download**
+### **Files to Download**
 
 [Transform DMS Training Files.zip](https://github.com/ramjiirw/Transform-Idox-DMS/files/15345601/Transform.DMS.Training.Files.zip)
