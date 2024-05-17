@@ -6,7 +6,7 @@
 2. Place the files where 32 bit MS Access is installed
 3. **Test opening the file 'Transform_4.2 Training 2024' using 32 bit MS Access**
 
-The opened transform tool will look like this:
+The opened transform tool will appear as below:
 
 ![image](https://github.com/ramjiirw/Transform-Idox-DMS/assets/160412030/902ba1fb-8e90-4094-a261-553844dca586)
 
