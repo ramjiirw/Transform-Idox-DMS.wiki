@@ -8,7 +8,8 @@
 
 The opened transform tool will look like this:
 
-https://github.com/ramjiirw/Transform-Idox-DMS/wiki/Transform-&-Idox-DMS
+![image](https://github.com/ramjiirw/Transform-Idox-DMS/assets/160412030/902ba1fb-8e90-4094-a261-553844dca586)
+
 
 4. Place the .csv files so that they are available to import into the transform tool during the training
 
