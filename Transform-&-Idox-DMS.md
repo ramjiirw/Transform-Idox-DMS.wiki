@@ -1,6 +1,6 @@
 **Transform for Idox DMS Training Files [Including User Guide]**
 
-****_The Transform tool can only be run on 32 Bit MS Access_****
+**_The Transform tool can only be run on 32 Bit MS Access_**
 
 **Course Files to Download**
 
