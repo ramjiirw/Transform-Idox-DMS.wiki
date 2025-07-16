@@ -20,3 +20,8 @@ The opened transform tool will appear as below:
 ### DMS Configuration Tool Download
 
 [DMS_Config_Exporter.zip](https://github.com/user-attachments/files/21255281/DMS_Config_Exporter.zip)
+
+### Course PowerPoint Download
+
+[DMS Transform 2025-07.pdf](https://github.com/user-attachments/files/21255492/DMS.Transform.2025-07.pdf)
+
