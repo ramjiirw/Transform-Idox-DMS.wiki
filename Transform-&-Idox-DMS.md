@@ -8,7 +8,7 @@ _**The Transform tool can only be run on 32 Bit MS Access**_
 
 1. Download and **<u>unzip</u>** the files
 2. Place the files where 32 bit MS Access is installed
-3. **Test opening the file 'Transform_4.2 Training 2024' using 32 bit MS Access**
+3. **Test opening the file 'Transform_4.2 Training 2024' using 32 bit MS Access only**
 4. Place the .csv files so that they are available to import into the transform tool during the training
 
 The opened transform tool will appear as below:
