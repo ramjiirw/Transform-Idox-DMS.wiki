@@ -17,4 +17,6 @@ The opened transform tool will appear as below:
 
 
 
-### Transform for Idox DMS Training Files [Including User Guide]
+### DMS Configuration Tool
+
+[DMS_Config_Exporter.zip](https://github.com/user-attachments/files/21255281/DMS_Config_Exporter.zip)
