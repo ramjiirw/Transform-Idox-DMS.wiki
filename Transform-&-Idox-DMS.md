@@ -17,3 +17,4 @@ The opened transform tool will appear as below:
 
 
 
+### Transform for Idox DMS Training Files [Including User Guide]
