@@ -2,7 +2,7 @@
 
 _**The Transform tool can only be run on 32 Bit MS Access**_
 
-**Course Files to Download**
+### Course Files to Download
 
 [Transform DMS Training Files.zip](https://github.com/ramjiirw/Transform-Idox-DMS/files/15345601/Transform.DMS.Training.Files.zip)
 
@@ -17,6 +17,6 @@ The opened transform tool will appear as below:
 
 
 
-### DMS Configuration Tool
+### DMS Configuration Tool Download
 
 [DMS_Config_Exporter.zip](https://github.com/user-attachments/files/21255281/DMS_Config_Exporter.zip)
